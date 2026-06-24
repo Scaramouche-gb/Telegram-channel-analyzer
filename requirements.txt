@@ -1,0 +1,3 @@
+hydrogram
+google-genai
+python-dotenv

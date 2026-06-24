@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Credentials and configuration
+.env
+
+# Hydrogram/Pyrogram sessions
+sessions/
+database/
+*.session
+*.session-journal
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Reports and temporary outputs
+report.md
